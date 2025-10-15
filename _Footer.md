@@ -6,3 +6,8 @@ Footer, Where i promote my stuff in a huge hope some random human would pass by 
 * **CRYPTO ETH MetaMask:** 0x83Cc0fe051bEf3c8D7633665F165fd9E1AFb10fC
 
 ***make sure you sending ETH so it does not get Lost forever*** *(caring about your money lol)*
+
+*adding Qr code in case y'all start making excuses that the code might be invalid*
+
+*
+* <img width="200" height="201" alt="Hegxib-ETH-metamask-0x83Cc0fe051bEf3c8D7633665F165fd9E1AFb10fC" src="https://github.com/user-attachments/assets/3ecc5f76-deca-434e-95b8-d95ee2bcc4a4" />

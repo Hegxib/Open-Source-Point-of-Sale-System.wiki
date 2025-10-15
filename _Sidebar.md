@@ -1,0 +1,1 @@
+Sidebar? like a bar but in the side?? Very Very not [Halal](https://guidetohalal.com/halal-basics/halal-vs-haram-basics/) typa shi.
